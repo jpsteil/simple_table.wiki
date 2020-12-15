@@ -1,5 +1,3 @@
-PY4WEB Guide
-
 * Installation
   * [pip install](https://github.com/jpsteil/simple_table/wiki/pip-install)
   * Github install
